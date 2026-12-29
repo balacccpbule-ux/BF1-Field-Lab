@@ -1,0 +1,30 @@
+PASS 128 starts, 96 pickups inside boundary. Nearest gun (horizontal m): 3.94 to 47.17
+PASS 16 sectors x 8, min horizontal candidate spacing 26.20
+PASS five nested 48-vertex circles inside expanded 57-vertex boundary
+PASS team 1 survives to time (116.9, 1)
+PASS team 2 survives to time (116.9, 2)
+PASS draw on equal survivors (116.9, 0)
+PASS late enemy deployment (116.9, 1)
+PASS team 1 eliminated (76.9, 2)
+PASS team 2 eliminated (48.9, 1)
+PASS simultaneous elimination (90.9, 0)
+PASS human team 1 dies ahead (45, 2)
+PASS human team 2 dies in assembly (4, 1)
+PASS human after final ring (100, 2)
+PASS bot death seals both teams early (116.9, 2)
+PASS stat-only death fallback (116.9, 1)
+PASS bot then human (18, 1)
+PASS repeated human death event (98, 2)
+PASS no bots present (116.9, 1)
+PASS pistol once on live human, no late weapon reset 1 0.5
+PASS pistol once on live human, no late weapon reset 1 2
+PASS pistol once on live human, no late weapon reset 1 4.7
+PASS pistol once on live human, no late weapon reset 2 0.5
+PASS pistol once on live human, no late weapon reset 2 2
+PASS pistol once on live human, no late weapon reset 2 4.7
+PASS wait for delayed human deploy 1
+PASS wait for delayed human deploy 2
+PASS first circle independent of human tag and late deployment lock
+PASS independent clock with no player data, red edges on vertices, green centers, shutdown
+PASS filtered spawn as only identity path, single grant and correct defeat 1
+PASS filtered spawn as only identity path, single grant and correct defeat 2

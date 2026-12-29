@@ -1,0 +1,15 @@
+True
+-- 01-蜂鸟风暴.fbmod
+-- 02-四响礼炮.fbmod
+-- 03-三连弩.fbmod
+-- 04-三角星图.fbmod
+-- 05-急救帐篷.fbmod
+-- 06-弹药温泉.fbmod
+-- 07-闪电急救.fbmod
+-- 08-本垒打.fbmod
+PASS 8 fbmods, 16 unique GUIDs and CAS hashes
+PASS 122865 unchanged including 26 legacy assets, 16 new
+PASS Kolibri, Model 1900 x2, crossbow x2, spotting flare and UI capacities
+PASS medic and supply boxes, syringe x2, shovel
+Martini-Henry loaded capacity 25 blast 100
+ PASS Q:\BF1Launcher\MSK-5161504\ModData\EmperorV2

@@ -1,0 +1,15 @@
+bin/
+run/
+*.exe
+*.dll
+*.log
+*.bak
+*.lnk
+*.zip
+ExitGuard/tests/Logs/
+ExitGuard/tests/sample.*
+ExitGuard/tests/fixture-child.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

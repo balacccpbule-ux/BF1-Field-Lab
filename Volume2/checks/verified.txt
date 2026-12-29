@@ -1,0 +1,25 @@
+True
+-- 09-西奈沙漠-最后防线.fbmod
+-- 10-沙暴发条.fbmod
+-- 11-双子星.fbmod
+-- 12-日蚀双弹仓.fbmod
+-- 13-火星快拔.fbmod
+-- 14-绿洲快递.fbmod
+-- 15-弹珠台.fbmod
+-- 16-海市蜃楼.fbmod
+PASS 8 fbmods, 28 unique GUIDs and CAS hashes
+PASS 122856 unchanged including 42 legacy assets, 28 new
+PASS all seven loadout modifications
+PASS spawn kit only M1911, 40 per team, 96 one-use primary pickups
+fc240c gameplay/weapons/smg/mp18/u_mp18_wep_trench
+9659fc gameplay/weapons/shotguns/remingtonm10/u_remingtonm10_wep_sweeper
+55979e gameplay/weapons/lmg/madsenmg/u_madsenmg_wep_stability
+f39508 gameplay/weapons/semiauto/mondragon/u_mondragon_wep_bipod
+67b8dc gameplay/weapons/singleaction/gewehr98/u_gewehr98_wep_longrange
+210627 gameplay/weapons/smg/berettam1918/u_berettam1918_wep_trench
+9e50ee gameplay/weapons/shotguns/browninga5/u_browninga5_wep_extensiontube
+0a7ab7 gameplay/weapons/lmg/huotautorifle/u_huotautorifle_wep_range
+PASS both teams reference 128 start points each
+PASS 16 equal-priority spawn sectors, shared opening bounds, 99 signal emitters
+PASS map-local mode and arena, 128 spawns, 96 weapons, two-team boundary links and all registry references
+PASS Q:\BF1Launcher\MSK-5161504\ModData\EmperorV2-P3

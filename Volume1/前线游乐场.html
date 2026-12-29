@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>前线游乐场 · 战地 1 离线配装卡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eae6d8;color:#202e2c;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1100px;margin:auto;padding:26px 32px 46px}header,section,.upper,.strip{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding-bottom:12px;border-bottom:3px solid}b,small,.num{font:700 13px/1.5 Consolas,monospace;letter-spacing:.12em}header b:before{content:"";display:inline-block;vertical-align:-1px;width:33px;height:11px;margin-right:10px;background:repeating-linear-gradient(-60deg,#b7441a 0 4px,transparent 4px 7px)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5vw,56px);letter-spacing:.05em;line-height:1.3}section{margin:22px 0}section p{color:#53625a;font-size:14px}button{border:0;border-radius:3px;background:#a83412;color:#fff4de;padding:12px 20px;font:700 16px "Microsoft YaHei",sans-serif;cursor:pointer;white-space:nowrap}button:hover{background:#842409}button:focus-visible{outline:3px solid #c36431;outline-offset:4px}
+aside{display:grid;grid-template-columns:1.6fr 1fr;color:#fff7e3;position:relative;background:#193630;isolation:isolate;overflow:hidden;border-radius:5px}aside:before{content:"";position:absolute;inset:0;opacity:.7;background:repeating-radial-gradient(ellipse at 80% 10%,transparent 0 23px,#6586793a 24px 25px,transparent 26px 32px);z-index:-1}aside div{padding:26px 32px}aside h2{font-size:clamp(26px,4vw,38px);line-height:1.4;margin:8px 0}aside p{max-width:32em}aside small{color:#ffd38c}aside div+div{border-left:1px dashed #aacbbb88;background:#0b211e55;display:flex;justify-content:center;flex-direction:column}aside div+div p{padding-top:8px;font-size:18px;font-weight:bold}#gear{margin-top:14px;font-size:14px;color:#ffdb9f}.strip{margin:26px 0 12px}.strip span{font-size:13px}.strip h2{font-size:21px}#grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}article{background:#faf8ef;border:1px solid #c4c5b9;border-top:4px solid #808f83;border-radius:3px;padding:14px 19px 17px}article.chosen{border-top-color:#af4017;background:#fffaf0;box-shadow:inset 0 0 0 1px #b9542766}article .num{font-size:21px;color:#687369}article.chosen .num{color:#ad3813}.upper{justify-content:flex-start;gap:10px}.upper span:last-child{margin-left:auto;color:#53635b;font-size:13px}.upper h3{font-size:21px}article strong{display:block;color:#97411e;font-size:14px;margin:6px 0}article p,footer{font-size:14px}article p+p{font-size:13px;color:#4b6359;margin-top:6px;border-top:1px dotted #c6cbbe;padding-top:6px}footer{margin-top:24px;padding-top:12px;border-top:2px solid}footer p+p{margin-top:8px}
+@media(max-width:690px){main{padding:14px}header small{font-size:10px;letter-spacing:0}header b{font-size:11px}header b:before{width:21px}section{align-items:flex-start;gap:10px;flex-direction:column}section button{width:100%}aside,#grid{grid-template-columns:1fr}aside div{padding:18px 20px}aside div+div{border-left:0;border-top:1px dashed #a6bbaa66}.strip{flex-wrap:wrap;gap:1px}.strip span{width:100%}.upper{gap:7px}article{padding:12px 14px}.upper h3{font-size:18px}}
+</style></head><body><main>
+<header><b>FIELD LAB &nbsp;/&nbsp; 01</b><small>BF1 &nbsp;·&nbsp; 离线人机 &nbsp;·&nbsp; 08 件装备</small></header>
+<section><div><h1>前线游乐场</h1><p>开局前抽一套，进游戏按原装备名选。挑战靠自己记分。</p></div><button type="button" id="next">↻　换一套挑战</button></section>
+<aside aria-live="polite"><div><small id="kit"></small><h2 id="title"></h2><p id="idea"></p><p id="gear"></p></div><div><small>额外挑战</small><p id="task"></p></div></aside>
+<div class="strip"><h2>装备清单</h2><span>橙色顶边为本轮推荐　·　数字对应模组文件名</span></div>
+<div id="grid"></div>
+<footer><p>在配装界面选原版同名装备。射击模式用游戏里的「切换射击模式」按键。补给用大箱，索敌用信号枪的索敌版。原有解锁条件照常生效。</p><p>这些是离线共享装备。同一对局里，使用相同装备的 AI 也可能享受增强。表内数字取自模组数据，实际动画、开火节奏和补给表现仍需实战确认。这张卡只抽取玩法，不会改动游戏。</p></footer>
+</main><script>
+const cards=[["蜂鸟风暴","全兵种","Kolibri 蜂鸟","48 发 · 720 RPM","每发 5 枚弹丸，按住扳机全自动开火。空仓换弹 1.45 秒。","先用短点射试手，进门再一口气泼完。"],["四响礼炮","突击兵","Model 1900","8 发 · 可切四连发","普通版每发 18 枚弹丸，独头弹版每发 2 枚。切到连发档，一次消耗 4 发。","一仓只有两轮齐射，试试用单发留足第二次机会。"],["三连弩","支援兵","十字弩 · 破片或高爆","6 发 · 默认三连发","一轮连射 3 发，也配置了单发档。空仓换弹 1.8 秒，自动补充延迟 8 秒。","试着在一轮齐射中移动准星，把三发分给不同窗口。"],["三角星图","侦察兵","信号枪 · 索敌","55 米 · 38 秒","一仓 3 发，最多同时保留 3 枚。扩大士兵、载具和地雷的扫描范围，闪光版不享受这组扫描参数。","把三个落点分开，小地图上更容易看到绕后的动静。"],["急救帐篷","医疗兵","医疗箱","治疗 8 → 20 米","治疗区用 3 秒扩至 20 米，8 米内还能补弹。仅供己方，容量无限，箱体仍能被摧毁。","别急着挪箱子，等治疗范围铺开再推进。"],["弹药温泉","支援兵","弹药箱","补弹 24 米 · 治疗 9 米","外圈快速补弹，内圈兼顾回血。仅供己方，容量无限，箱体仍能被摧毁。","把补给点落在两条路中间，自己留在内圈打连弩。"],["闪电急救","医疗兵","医疗针筒","动作冷却 0.25 秒","自动补充延迟 0.65 秒，复活初始生命比例 100%。动画、距离和队友是否跳过仍会影响救援。","配合医疗箱试一轮连续救人。AI 是否主动救援仍由原逻辑决定。"],["本垒打","全兵种","工兵铲","基础伤害 155","提高命中与致命一击的冲量。保留近战判定及处决动作，击飞表现会受动画限制。","试试正面普通挥击，和背后触发处决的表现对比。"]];
+const modes=[["支援兵","移动炮台","先放弹药箱，再把两轮连弩分给左右两条路。","一条命内，在同一补给圈里让两条路都出现命中提示。",[3,6,1]],["突击兵","两声敲门","把 Model 1900 切到连发档。第一轮开路，第二轮留到下个门口。","一仓穿过两间屋子，中途不能换弹。",[2,1,8]],["侦察兵","夜空三角","用索敌信号弹分头照亮正面和两翼，接着掏出你已有的爆炸马提尼。","在第一枚信号弹熄灭前，从三个方向里找到两个不同的目标。",[4,1,8]],["医疗兵","不许下班","先丢医疗箱，等三秒让治疗区铺开。针筒负责救人，蜂鸟负责自保。","一次部署救起三名队友，全程不碰主武器。",[5,7,1]],["突击兵","小鸟与铁铲","主武器整局休假。只用蜂鸟和工兵铲，跟着队友一起冲进目标区。","在同一个目标区内，分别用两件装备各完成一次击杀。",[1,8]],["支援兵","最后一班车","守住一只弹药箱，等三连弩补充时换蜂鸟，贴身再换工兵铲。","守同一处 60 秒，期间不能重新放箱。",[6,3,1,8]]];
+const el=id=>document.getElementById(id);
+const number=i=>String(i).padStart(2,'0');
+cards.forEach(([name,role,item,stat,info,tip],i)=>{
+ const a=document.createElement('article');
+ a.innerHTML='<div class="upper"><span class="num">'+number(i+1)+'</span><h3>'+name+'</h3><span>'+role+'</span></div><strong>'+item+'　/　'+stat+'</strong><p>'+info+'</p><p>'+tip+'</p>';
+ el('grid').append(a);
+});
+let current=0,deck=[];
+function draw(i){
+ const [role,name,idea,task,gear]=modes[i];
+ current=i;
+ el('kit').textContent='配装 '+number(i+1)+' / '+number(modes.length)+'　·　'+role;
+ el('title').textContent=name;el('idea').textContent=idea;el('task').textContent=task;
+ el('gear').textContent=gear.map(x=>number(x)+' '+cards[x-1][0]).join('　');
+ Array.from(el('grid').children).forEach((a,k)=>a.classList.toggle('chosen',gear.includes(k+1)));
+}
+function refill(){deck=modes.map((_,i)=>i);for(let i=deck.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[deck[i],deck[k]]=[deck[k],deck[i]]}if(deck[deck.length-1]===current)deck.unshift(deck.pop());}
+draw(0);refill();deck=deck.filter(n=>n!==0);
+el('next').onclick=()=>{if(!deck.length)refill();draw(deck.pop())};
+</script></body></html>
