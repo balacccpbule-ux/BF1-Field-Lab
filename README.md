@@ -9,8 +9,8 @@
 ## 下载（Releases）
 
 前往本仓库 [Releases (`v1.0.0`)](https://github.com/balacccpbule-ux/BF1-Field-Lab/releases/tag/v1.0.0) 直接下载打包好的 `.fbmod` 整合压缩包：
-- `前线游乐场-8件套.zip`（Volume 1：01–08）
-- `西奈沙漠-第二批8件套.zip`（Volume 2：09–16）
+- `BF1-Field-Lab-Volume1-8pack.zip`（Volume 1：前线游乐场 01–08）
+- `BF1-Field-Lab-Volume2-Sinai-8pack.zip`（Volume 2：西奈沙漠 · 最后防线与第二批 09–16）
 
 ---
 
